@@ -1,0 +1,12 @@
+/node_modules
+/vendor
+.env
+.env.backup
+.env.production
+chatter.log
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+/storage/*.key
+/public/storage
